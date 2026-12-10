@@ -1,0 +1,245 @@
+{
+  "status": "completed",
+  "phase": "gpt2-trials",
+  "numerical_acceptance": "GPT-2 diagnostics retained; no overall numerical correctness pass assigned",
+  "timing_scope": "Forward plus BF16 output copy to CPU; input transfer excluded",
+  "cache_policy": "Existing persistent SDK cache shared and preserved; warm timings only",
+  "benchmarks": [
+    {
+      "model": "gpt2",
+      "pe_fusion": 1,
+      "input": "campus",
+      "input_sha256": "e0f648a87ffd0d19f70cada1952ed90c7abbcbe3f7f02448b3c63f9901db9cfb",
+      "modes": {
+        "Eager": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            126957,
+            127179,
+            127253
+          ],
+          "trial_means_ms": [
+            138.32418166,
+            138.26581628,
+            138.01231968
+          ],
+          "pooled_mean_ms": 138.20077254,
+          "between_process_stddev_of_trial_means_ms": 0.16579351533540618,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        },
+        "Compile": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            127031,
+            127105,
+            127327
+          ],
+          "trial_means_ms": [
+            4.18806972,
+            4.21347396,
+            4.24301054
+          ],
+          "pooled_mean_ms": 4.214851406666667,
+          "between_process_stddev_of_trial_means_ms": 0.027496298751972938,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        }
+      },
+      "compile_speedup_ratio_of_pooled_means": 32.789002317236296
+    },
+    {
+      "model": "gpt2",
+      "pe_fusion": 1,
+      "input": "cooking",
+      "input_sha256": "331d294e94e24db60ce6f6a8d94aa0407991a8243de8357dab7a418994c4b2dd",
+      "modes": {
+        "Eager": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            126957,
+            127179,
+            127253
+          ],
+          "trial_means_ms": [
+            138.3110049,
+            138.2164117,
+            138.2424404
+          ],
+          "pooled_mean_ms": 138.256619,
+          "between_process_stddev_of_trial_means_ms": 0.04886453616918681,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        },
+        "Compile": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            127031,
+            127105,
+            127327
+          ],
+          "trial_means_ms": [
+            4.24435464,
+            4.21000782,
+            4.26224542
+          ],
+          "pooled_mean_ms": 4.238869293333333,
+          "between_process_stddev_of_trial_means_ms": 0.026547287704775532,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        }
+      },
+      "compile_speedup_ratio_of_pooled_means": 32.6163911723918
+    },
+    {
+      "model": "gpt2",
+      "pe_fusion": 1,
+      "input": "original_diagnostic",
+      "input_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+      "modes": {
+        "Eager": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            126957,
+            127179,
+            127253
+          ],
+          "trial_means_ms": [
+            138.30316316,
+            138.5221682,
+            138.32742496
+          ],
+          "pooled_mean_ms": 138.38425210666668,
+          "between_process_stddev_of_trial_means_ms": 0.12005330205811945,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        },
+        "Compile": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            127031,
+            127105,
+            127327
+          ],
+          "trial_means_ms": [
+            4.28773644,
+            4.25823006,
+            4.30429624
+          ],
+          "pooled_mean_ms": 4.283420913333333,
+          "between_process_stddev_of_trial_means_ms": 0.02333433227577214,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        }
+      },
+      "compile_speedup_ratio_of_pooled_means": 32.30694692550699
+    },
+    {
+      "model": "gpt2",
+      "pe_fusion": 1,
+      "input": "science",
+      "input_sha256": "c57fe81004d3b155706ab9b8da96782c70d4a60e27605237c05f69140df6801b",
+      "modes": {
+        "Eager": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            126957,
+            127179,
+            127253
+          ],
+          "trial_means_ms": [
+            138.30983208,
+            138.19003448,
+            138.18975042
+          ],
+          "pooled_mean_ms": 138.22987232666668,
+          "between_process_stddev_of_trial_means_ms": 0.06924732332276032,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        },
+        "Compile": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            127031,
+            127105,
+            127327
+          ],
+          "trial_means_ms": [
+            4.23174614,
+            4.26808016,
+            4.25705932
+          ],
+          "pooled_mean_ms": 4.252295206666667,
+          "between_process_stddev_of_trial_means_ms": 0.018629622492947365,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        }
+      },
+      "compile_speedup_ratio_of_pooled_means": 32.50712041580569
+    },
+    {
+      "model": "gpt2",
+      "pe_fusion": 1,
+      "input": "travel",
+      "input_sha256": "3340eaa0c7b02f562d116aaff46429ab358c686aefea0784e5723ae561598269",
+      "modes": {
+        "Eager": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            126957,
+            127179,
+            127253
+          ],
+          "trial_means_ms": [
+            138.2449212,
+            138.26721246,
+            138.09287358
+          ],
+          "pooled_mean_ms": 138.20166908,
+          "between_process_stddev_of_trial_means_ms": 0.09487660767166772,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        },
+        "Compile": {
+          "independent_process_trials": 3,
+          "timed_calls_per_trial": 50,
+          "total_timings": 150,
+          "trial_pids": [
+            127031,
+            127105,
+            127327
+          ],
+          "trial_means_ms": [
+            4.2849423,
+            4.21229386,
+            4.27928004
+          ],
+          "pooled_mean_ms": 4.2588387333333335,
+          "between_process_stddev_of_trial_means_ms": 0.04040834347370515,
+          "initial_output_hashes_identical_across_trials": true,
+          "all_last_outputs_match_initial": true
+        }
+      },
+      "compile_speedup_ratio_of_pooled_means": 32.45055230626952
+    }
+  ],
+  "profiles": []
+}

@@ -1,0 +1,138 @@
+{
+  "status": "profile_captured",
+  "mode": "Compile",
+  "trace": "/root/furiosa-project/profiles_transformers515/gpt2_compile_20261210T084911749408Z.json",
+  "model_id": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "furiosa_torch": "2026.6.0b0",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.15.0",
+  "device": "furiosa:0",
+  "dtype": "bfloat16",
+  "pe_fusion": 1,
+  "fusion": "Fusion(num_fusion=1, num_pe_per_cluster=1, num_chips=1, num_clusters_per_chip=1)",
+  "batch_size": 1,
+  "sequence_length": 64,
+  "use_cache": false,
+  "cpu_fallback": false,
+  "warmup_calls": 10,
+  "profiled_warm_iterations": 3,
+  "NPU_profile_detail": "info",
+  "profile_input_ids_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+  "profile_scope": "Warm forward and output copy; input transfer appears only in a separate labelled diagnostic",
+  "cache_policy": "Existing persistent SDK cache reused; initial calls and compilation outside trace",
+  "numerical_acceptance": "not_assigned; finite raw allclose failures remain recorded",
+  "checks": [
+    {
+      "input": "original_diagnostic",
+      "input_ids_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+      "vs_CPU_FP32": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 35.65478515625,
+        "mean_abs_diff": 1.7844181060791016,
+        "top1_agreement_count": 60,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      },
+      "vs_CPU_BF16": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 45.0,
+        "mean_abs_diff": 1.5355514287948608,
+        "top1_agreement_count": 62,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      }
+    },
+    {
+      "input": "campus",
+      "input_ids_sha256": "e0f648a87ffd0d19f70cada1952ed90c7abbcbe3f7f02448b3c63f9901db9cfb",
+      "vs_CPU_FP32": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 109.01101684570312,
+        "mean_abs_diff": 2.5478780269622803,
+        "top1_agreement_count": 61,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      },
+      "vs_CPU_BF16": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 20.0,
+        "mean_abs_diff": 1.2706588506698608,
+        "top1_agreement_count": 63,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      }
+    },
+    {
+      "input": "travel",
+      "input_ids_sha256": "3340eaa0c7b02f562d116aaff46429ab358c686aefea0784e5723ae561598269",
+      "vs_CPU_FP32": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 20.333526611328125,
+        "mean_abs_diff": 0.9931250214576721,
+        "top1_agreement_count": 60,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      },
+      "vs_CPU_BF16": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 10.5,
+        "mean_abs_diff": 0.7868397831916809,
+        "top1_agreement_count": 60,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      }
+    },
+    {
+      "input": "cooking",
+      "input_ids_sha256": "331d294e94e24db60ce6f6a8d94aa0407991a8243de8357dab7a418994c4b2dd",
+      "vs_CPU_FP32": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 21.42020034790039,
+        "mean_abs_diff": 1.317142128944397,
+        "top1_agreement_count": 58,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      },
+      "vs_CPU_BF16": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 28.0,
+        "mean_abs_diff": 1.2230573892593384,
+        "top1_agreement_count": 60,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      }
+    },
+    {
+      "input": "science",
+      "input_ids_sha256": "c57fe81004d3b155706ab9b8da96782c70d4a60e27605237c05f69140df6801b",
+      "vs_CPU_FP32": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 32.07572937011719,
+        "mean_abs_diff": 1.5061737298965454,
+        "top1_agreement_count": 59,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      },
+      "vs_CPU_BF16": {
+        "finite": true,
+        "raw_allclose": false,
+        "max_abs_diff": 30.0625,
+        "mean_abs_diff": 1.0833646059036255,
+        "top1_agreement_count": 61,
+        "positions": 64,
+        "last_position_top1_agrees": true
+      }
+    }
+  ],
+  "limitation": "Profiling overhead affects wall times. Use unprofiled runs for latency comparisons. Device-event contents still require inspection."
+}

@@ -1,0 +1,159 @@
+{
+  "purpose": "CPU check of the prepared-mask rewrite after a library upgrade",
+  "device": "cpu",
+  "transformers": "5.15.0",
+  "torch": "2.14.1+cu130",
+  "model_id": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "attention_implementation": "eager",
+  "batch_size": 1,
+  "sequence_length": 64,
+  "model_source_sha256": "1d42834fd0753c0d3887aa79d8dc927b3459bb5b1e0d106c5eb41ad54a738593",
+  "input_manifest_sha256": "0f5d823afe712826b011f901ce3847fb14b835c13c0a2020c350efa5e4e741de",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "checks": [
+    {
+      "input": "original_diagnostic",
+      "input_ids_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+      "precision": "FP32",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.float32",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "original_diagnostic",
+      "input_ids_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+      "precision": "BF16",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.bfloat16",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "campus",
+      "input_ids_sha256": "e0f648a87ffd0d19f70cada1952ed90c7abbcbe3f7f02448b3c63f9901db9cfb",
+      "precision": "FP32",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.float32",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "campus",
+      "input_ids_sha256": "e0f648a87ffd0d19f70cada1952ed90c7abbcbe3f7f02448b3c63f9901db9cfb",
+      "precision": "BF16",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.bfloat16",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "travel",
+      "input_ids_sha256": "3340eaa0c7b02f562d116aaff46429ab358c686aefea0784e5723ae561598269",
+      "precision": "FP32",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.float32",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "travel",
+      "input_ids_sha256": "3340eaa0c7b02f562d116aaff46429ab358c686aefea0784e5723ae561598269",
+      "precision": "BF16",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.bfloat16",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "cooking",
+      "input_ids_sha256": "331d294e94e24db60ce6f6a8d94aa0407991a8243de8357dab7a418994c4b2dd",
+      "precision": "FP32",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.float32",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "cooking",
+      "input_ids_sha256": "331d294e94e24db60ce6f6a8d94aa0407991a8243de8357dab7a418994c4b2dd",
+      "precision": "BF16",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.bfloat16",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "science",
+      "input_ids_sha256": "c57fe81004d3b155706ab9b8da96782c70d4a60e27605237c05f69140df6801b",
+      "precision": "FP32",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.float32",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "input": "science",
+      "input_ids_sha256": "c57fe81004d3b155706ab9b8da96782c70d4a60e27605237c05f69140df6801b",
+      "precision": "BF16",
+      "output_shape": [
+        1,
+        64,
+        50257
+      ],
+      "output_dtype": "torch.bfloat16",
+      "finite": true,
+      "outputs_close": true,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "scope": "Mask equivalence within each CPU precision; not a CPU/NPU or cross-version correctness pass",
+  "status": "passed"
+}

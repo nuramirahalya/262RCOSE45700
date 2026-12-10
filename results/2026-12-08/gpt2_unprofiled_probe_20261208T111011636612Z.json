@@ -1,0 +1,51 @@
+{
+  "purpose": "Quick unprofiled diagnostic; not the final repeatability study",
+  "model_id": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "input_ids_sha256": "7235931277ece49083331fbae63d52a9d80bdc91d3c4dcc2d84ae6bb8bf5989a",
+  "furiosa_torch": "2026.6.0b0",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1",
+  "device": "furiosa:0",
+  "dtype": "bfloat16",
+  "fusion": "Fusion(num_fusion=1, num_pe_per_cluster=1, num_chips=1, num_clusters_per_chip=1)",
+  "pe_fusion": 1,
+  "cpu_fallback": false,
+  "profiler_active": false,
+  "NPU_profile_setting": "error",
+  "batch_size": 1,
+  "sequence_length": 64,
+  "warmup_calls": 10,
+  "timed_calls": 5,
+  "timing_scope": "Forward plus complete BF16 output copy to CPU; input transfer excluded",
+  "cache_policy": "Existing SDK compiler cache; first calls and warm-up excluded",
+  "mode_order": [
+    "Eager",
+    "Compile"
+  ],
+  "results": {
+    "Eager": {
+      "samples_ms": [
+        138.455789,
+        138.593259,
+        138.448439,
+        138.667529,
+        138.361319
+      ],
+      "mean_ms": 138.505267,
+      "last_output_finite": true
+    },
+    "Compile": {
+      "samples_ms": [
+        1809.532108,
+        1809.533989,
+        1809.568235,
+        1809.496829,
+        1809.767783
+      ],
+      "mean_ms": 1809.5797888000002,
+      "last_output_finite": true
+    }
+  },
+  "numerical_acceptance": "not_assigned; see separate five-input numerical diagnostics"
+}
