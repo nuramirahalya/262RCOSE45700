@@ -1,0 +1,74 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "eager": {
+        "time_through_first_output_ms": 2766.1841455847025,
+        "warm_mean_ms": 0.9005682356655598
+      },
+      "compile": {
+        "time_through_first_output_ms": 727.007182314992,
+        "warm_mean_ms": 0.42768023908138275
+      },
+      "break_even_request": 1
+    },
+    {
+      "trial": 2,
+      "eager": {
+        "time_through_first_output_ms": 2771.9184244051576,
+        "warm_mean_ms": 0.9127315320074558
+      },
+      "compile": {
+        "time_through_first_output_ms": 733.3487514406443,
+        "warm_mean_ms": 0.42692776769399643
+      },
+      "break_even_request": 1
+    },
+    {
+      "trial": 3,
+      "eager": {
+        "time_through_first_output_ms": 2768.2318976148963,
+        "warm_mean_ms": 0.9920412860810757
+      },
+      "compile": {
+        "time_through_first_output_ms": 735.1725781336427,
+        "warm_mean_ms": 0.4291556216776371
+      },
+      "break_even_request": 1
+    },
+    {
+      "trial": 4,
+      "eager": {
+        "time_through_first_output_ms": 2772.3842468112707,
+        "warm_mean_ms": 0.9001044556498528
+      },
+      "compile": {
+        "time_through_first_output_ms": 728.9642076939344,
+        "warm_mean_ms": 0.4282049462199211
+      },
+      "break_even_request": 1
+    },
+    {
+      "trial": 5,
+      "eager": {
+        "time_through_first_output_ms": 2760.7419583946466,
+        "warm_mean_ms": 0.8993419073522091
+      },
+      "compile": {
+        "time_through_first_output_ms": 729.794736020267,
+        "warm_mean_ms": 0.4305987060070038
+      },
+      "break_even_request": 1
+    }
+  ],
+  "medians": {
+    "eager": {
+      "time_through_first_output_ms": 2768.2318976148963,
+      "warm_mean_ms": 0.9005682356655598
+    },
+    "compile": {
+      "time_through_first_output_ms": 729.794736020267,
+      "warm_mean_ms": 0.4282049462199211
+    }
+  }
+}
